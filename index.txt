@@ -1,2 +1,9 @@
 adding text to git and github
 use git bash for ls -a 
+git add . another way to add current modification in the 
+file 
+to push into github 
+git push <repo name> <branchname> by default repo name is origin
+to just push with (git push) into github use -
+first time use  GIT PUSH -U REPO branchname . afterward use git push directly
+
