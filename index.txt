@@ -6,4 +6,4 @@ to push into github
 git push <repo name> <branchname> by default repo name is origin
 to just push with (git push) into github use -
 first time use  GIT PUSH -U REPO branchname . afterward use git push directly
-
+adding more line to use git push after GIT PUSH -U REPO branchname
